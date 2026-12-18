@@ -1,20 +1,22 @@
-/*
-Создайте функции:
-   hasClass(elem, elemСlass),
-   addClass(elem, elemСlass),
-   removeClass(elem, elemСlass),
-   toggleClass(elem, elemСlass),
-которые позволяют проверить, есть ли у элемента заданный CSS-класс, добавить к нему CSS-класс, удалить CSS-класс и переключить CSS-класс.
+function hasClass(elem, elemClass) {
+    return elem.classList.contains(elemClass);
+}
 
-В функции передаются 2 параметра:
-   elem - DOM-элемент, который проверяется,
-   elemСlass - название класса, которое проверяется.
-*/
+function addClass(elem, elemClass) {
+    elem.classList.add(elemClass);
+}
 
-export function hasClass(elem, elemClass) {}
+function removeClass(elem, elemClass) {
+    elem.classList.remove(elemClass);
+}
 
-export function addClass(elem, elemClass) {}
+function toggleClass(elem, elemClass) {
+    elem.classList.toggle(elemClass);
+}
 
-export function removeClass(elem, elemClass) {}
-
-export function toggleClass(elem, elemClass) {}
+module.exports = {
+    hasClass,
+    addClass,
+    removeClass,
+    toggleClass,
+};
